@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        #cont{
+            display: flex;
+
+            border:1px solid black; 
+        }
+      .a1{
+
+        border: 1px solid black;
+      }  
+
+
+    </style>
+</head>
+<body>
+ <fieldset>
+    <legend>My Form</legend>
+    <label>My Name:</label> <input id="na" type="text"><br><br>
+    <label>My Address :</label><input id="nb" type="text"><br><br>
+    <button type="button">Submit</button>&nbsp; <button onclick="myDelete()" type="button">Cancel</button>
+ </fieldset> 
+ 
+ <div id="cont">
+    <div class="1"> div 1</div>
+    <div class="2"> div 2</div>
+    <div class="3"> div 3</div>
+ </div>
+
+ <button type="button" onClickSubmit="myQuery()">query</button>
+</body>
+
+<script type="text/javascript" src="jquery.min.js">
+
+<script type="text/javascript"> 
+
+Function myQuery(){
+    $('.a1').css('width','200px');
+    $('a1').css('height', '300px');
+    $('.a1').fadeToggle(4000);
+}  
+
+
+    Function myDelete(){
+        document.getElementById("na").value ='';
+        document.getElementById("nb").value ='';
+
+        document.getElementById("na").style.backgroundColor = 'red';
+        document.getElementsByClassName("a1").style.backgroundColor = 'black';
+
+    }
+</script>
+
+</html>
+<!DOCTYPE html>
+<html lang="en">
+    <head></head>
+</html>
